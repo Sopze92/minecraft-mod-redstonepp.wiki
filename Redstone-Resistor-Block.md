@@ -1,0 +1,17 @@
+<p align=center>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/states.webp?raw=true"/>
+<br>
+The <b>Redstone Resistor</b> decrements the redstone signal by an amount set by the user 
+<hr>
+
+## Usage
+Right-click on the block to cycle the signal decrement upwards, from 0 to 15
+<br>
+If the input is greater than 0, the output will be the input minus the value stored by the block <i>(with a lower limit of 0)</i>
+<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/recipe.webp?raw=true"/></p>
+
+## Wiring / Locking
+<p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/wiring.webp?raw=true"/><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/lock.webp?raw=true"/></p>
+The <b>Redstone Resistor</b> can only be connected on its back side, and outputs throught the front
+<br><br>
+The <b>Redstone Resistor</b> can be locked by providing a redstone signal on its side via another diode block. When the <b>Redstone Resistor</b> is locked, it On/Off state wont change, and the output signal will remain unchanged even if the input is changed or removed
