@@ -1,0 +1,17 @@
+<p align=center>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/states.webp?raw=true"/>
+<br>
+The <b>Redstone Coil</b> increments the redstone signal by an amount set by the user 
+<hr>
+
+## Usage
+Right-click on the block to cycle the signal increment upwards, from 0 to 15
+<br>
+If the input is greater than 0, the output will be the input + the value stored by the block <i>(limited to 15 as any other redstone signal)</i>
+<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/recipe.webp?raw=true"/></p>
+
+## Wiring / Locking
+<p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/wiring.webp?raw=true"/><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/lock.webp?raw=true"/></p>
+The <b>Redstone Coil</b> can only be connected on its back side, and outputs throught the front
+<br><br>
+The <b>Redstone Coil</b> can be locked by providing a redstone signal on its side via another diode block. When the <b>Redstone Coil</b> is locked, it On/Off state wont change, and the output signal will remain unchanged even if the input is changed or removed
