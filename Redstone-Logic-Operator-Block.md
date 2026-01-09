@@ -37,6 +37,8 @@ The available operators and their result are the following:
 |im|Imply|!(A>T)\|\|B>T|Outputs C if A is not above T, or B is, 0 otherwise|
 |!im|Nimply|A>T&&!(B>T)|Outputs C if A is above T and B is not, 0 otherwise|
 
+If the operation succeeds, the block's screen will produce an amethyst glow
+
 ## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/wiring.webp?raw=true"/></p>
 The <b>Redstone Logic Operator</b> can be connected on its back and both sides, and outputs throught the front
