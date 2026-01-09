@@ -4,11 +4,14 @@
 The <b>Redstone Random Emitter</b> randomly provides a signal of also a random strength using a rate set by the user or by the world
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/random_emitter/recipe.webp?raw=true"/></p>
+
 ## Usage
 When powered, you can right-click on the block to cycle the rate length upwards, it has 8 possible rates
 <br>
 The rate of the random signal will be defined by the position of the lever, which is set by the user <i>(if powered)</i>, or by the world's random tick rate <i>(if unpowered)</i>
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/random_emitter/recipe.webp?raw=true"/></p>
+<br><br>
 The max time it can take to provide a signal based on the selected rate are the following:
 
 |Rate|Ticks|Seconds|
