@@ -4,11 +4,13 @@
 The <b>Redstone Resistor</b> decrements the redstone signal strength by an amount set by the user 
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/recipe.webp?raw=true"/></p>
+
 ## Usage
 Right-click on the block to cycle the signal decrement upwards, from 0 to 15
 <br>
 If the input is greater than 0, the output will be the input minus the value stored by the block <i>(with a lower limit of 0)</i>
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/recipe.webp?raw=true"/></p>
 
 ## Wiring / Locking
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/wiring.webp?raw=true"/><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/lock.webp?raw=true"/></p>
