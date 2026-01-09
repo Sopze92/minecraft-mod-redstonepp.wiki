@@ -39,7 +39,7 @@ The available operators and their result are the following:
 
 ## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/wiring.webp?raw=true"/></p>
-The <b>Redstone Signal Operator</b> can be connected on its back and both sides, and outputs throught the front
+The <b>Redstone Logic Operator</b> can be connected on its back and both sides, and outputs throught the front
 
 ## Analog Signal
-A comparator can be used to get the internal value stored in the block by <i>reading</i> it from the <b>Redstone Signal Operator</b> side
+A comparator can be used to get the internal value stored in the block by <i>reading</i> it from the <b>Redstone Logic Operator</b> side
