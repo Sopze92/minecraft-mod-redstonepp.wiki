@@ -4,11 +4,14 @@
 The <b>Redstone Oscillator</b> repeats the input signal in form of pulsing sine waves of a duration set by the user
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/oscillator/recipe.webp?raw=true"/></p>
+
 ## Usage
 Right-click on the block to cycle the wave duration level upwards, from 1 to 8
 <br>
 If the input is greater than 0, it will generate and output sine waves using the input strength with a duration defined by the level set by the user
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/oscillator/recipe.webp?raw=true"/></p>
+<br><br>
 The wave duration based on the value choosen is the following:
 
 |Value|Ticks|Seconds|
