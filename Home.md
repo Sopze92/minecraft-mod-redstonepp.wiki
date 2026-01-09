@@ -1,5 +1,11 @@
 Welcome to the Redstone++ mod wiki
 
+This mod aims to enhance the vanilla redstone experience in a vanilla fitting style by adding some useful components and easing the construction process of your redstone contraptions
+
+# Debug Overlay
+
+Theres a debug overlay to assist on your redstone constructions, see more [here](Debug-Overlay)
+
 # Blocks
 
 <p align=center>
@@ -36,4 +42,4 @@ Welcome to the Redstone++ mod wiki
 <img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/raw/main/.resources/blocks/manlight_detector/states.webp?raw=true">
 </p>
 
-Find out more about the blocks on the specific block page
+Find out more about the blocks on the specific block pages

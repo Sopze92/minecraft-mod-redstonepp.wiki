@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/resistor/states.webp?raw=true"/>
 <br>
 The <b>Redstone Resistor</b> decrements the redstone signal strength by an amount set by the user 

@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/states.webp?raw=true"/>
 <br>
 The <b>Redstone Latch</b> switches its On/Off state every time it gets powered, and retains the input strength

@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/states.webp?raw=true"/>
 <br>
 The <b>Redstone Logic Operator</b> passes two signals through an operator set by the user and outputs the result, using an optional threshold
@@ -26,18 +27,18 @@ The available operators and their result are the following:
 
 |Operator|Name|Operation|Description|
 |-|-|-|-|
-|buf|Buffer|A>T|Outputs C if A is above T (B unused), 0 otherwise|
-|!|Not|!(A>T)|Outputs C if A is not above T (B unused), 0 otherwise|
-|&&|And|A>T&&B>T|Outputs C if A and B are above T, 0 otherwise|
-|\|\||Or|A>T\|\|B>T|Outputs C if either (or both) A or B are above T, 0 otherwise|
-|!&&|Nand|!(A>T&&B>T)|Outputs C if not both A and B are above T, 0 otherwise|
-|!\|\||Nor|!(A>T\|\|B>T)|Outputs C if none of A and B are above T, 0 otherwise|
-|^|Xor|A>T!=B>T|Outputs C if only one of A and B are above T, 0 otherwise|
-|!^|XNor|A>T==B>T|Outputs C if both of A and B have the same result testing against T, 0 otherwise|
-|im|Imply|!(A>T)\|\|B>T|Outputs C if A is not above T, or B is, 0 otherwise|
-|!im|Nimply|A>T&&!(B>T)|Outputs C if A is above T and B is not, 0 otherwise|
+|buf|**Buffer**|A>T|Succeeds if `A` is above `T` (B unused)|
+|!|**Not**|!(A>T)|Succeeds if `A` is not above `T` (B unused)|
+|&&|**And**|A>T&&B>T`|Succeeds if `A` and `B` are above `T`|
+|\|\||**Or**|A>T\|\|B>T`|Succeeds if either _(or both)_ `A` or `B` are above `T`|
+|!&&|**Nand**|!(A>T&&B>T)|Succeeds if not both `A` and `B` are above `T`|
+|!\|\||**Nor**|!(A>T\|\|B>T)|Succeeds if none of `A` and `B` are above `T`|
+|^|**Xor**|A>T!=B>T|Succeeds if only one of `A` and `B` are above `T`|
+|!^|**XNor**|A>T==B>T|Succeeds if both of `A` and `B` have the same result testing against `T`|
+|im|**Imply**|!(A>T)\|\|B>T|Succeeds if `A` is not above `T`, or `B` is|
+|!im|**Nimply**|A>T&&!(B>T)|Succeeds if `A` is above `T` and `B` is not|
 
-If the operation succeeds, the block's screen will produce an amethyst glow
+If the operation succeeds, the block's screen will produce an amethyst glow and the output will be a signal of `C` strength, otherwise it will output no signal
 
 ## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/wiring.webp?raw=true"/></p>

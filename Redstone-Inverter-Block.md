@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/inverter/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/inverter/states.webp?raw=true"/>
 <br>
 The <b>Redstone Inverter</b> inverts the input signal and outputs it

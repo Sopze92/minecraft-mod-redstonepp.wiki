@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/oscillator/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/oscillator/states.webp?raw=true"/>
 <br>
 The <b>Redstone Oscillator</b> repeats the input signal in form of pulsing sine waves of a duration set by the user

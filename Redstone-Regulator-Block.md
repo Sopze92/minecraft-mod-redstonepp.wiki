@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/regulator/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/regulator/states.webp?raw=true"/>
 <br>
 The <b>Redstone Regulator</b> limits the redstone signal strength by a limit value set by the user 

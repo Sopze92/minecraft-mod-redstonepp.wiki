@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/emitter/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/emitter/states.webp?raw=true"/>
 <br>
 The <b>Redstone Emitter</b> provides a constant source of redstone signal with a strength set by the user

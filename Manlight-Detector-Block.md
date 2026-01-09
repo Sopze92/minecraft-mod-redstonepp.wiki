@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/manlight_detector/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/manlight_detector/states.webp?raw=true"/>
 <br>
 The <b>Manlight Detector</b> provides a signal of a strength based on the light level it is receiving from an artificial source

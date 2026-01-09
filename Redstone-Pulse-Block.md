@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/pulse/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/pulse/states.webp?raw=true"/>
 <br>
 The <b>Redstone Pulse</b> repeats the input signal in form of pulses with an interval set by the user

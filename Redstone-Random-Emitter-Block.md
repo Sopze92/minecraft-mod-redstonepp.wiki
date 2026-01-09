@@ -1,4 +1,5 @@
 <p align=center>
+<img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/random_emitter/icon.webp?raw=true"/><br>
 <img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/random_emitter/states.webp?raw=true"/>
 <br>
 The <b>Redstone Random Emitter</b> randomly provides a signal of also a random strength using a rate set by the user or by the world
