@@ -32,7 +32,7 @@ The available operators and their result are the following:
 |<|Less|A<B|Outputs C if A's strength is less than B's, 0 otherwise|
 |<=|Less or Equal|A<=B|Outputs C if A's strength is lessor equal to B's, 0 otherwise|
 
-## Wiring / Locking
+## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/signal_operator/wiring.webp?raw=true"/></p>
 The <b>Redstone Signal Operator</b> can be connected on its back and both sides, and outputs throught the front
 
