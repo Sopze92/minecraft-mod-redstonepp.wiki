@@ -1,18 +1,3 @@
-<p align=center>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot1.webp?raw=true"/>
-<img width=16px>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot0.webp?raw=true"/><br>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot2.webp?raw=true"/>
-<img width=16px>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot3.webp?raw=true"/><br>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot4.webp?raw=true"/>
-<img width=16px>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot5.webp?raw=true"/><br>
-<img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot6.webp?raw=true"/><br>
-The <b>Debug Overlay</b> renders some info over the redstone blocks in realtime
-</p> 
-<hr>
-
 ## Settings
 <p align=center><img width=512px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/options.webp?raw=true"/><br>
 Debug Options screen
@@ -32,3 +17,18 @@ The range renderer origin point, setting this **ON** will make the range rendere
 
 ### Show Unpowered Wire
 Wether to include **Redstone Dust** blocks with no power in the range renderer
+
+## Screenshots
+<p align=center>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot1.webp?raw=true"/>
+<img width=16px>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot0.webp?raw=true"/><br>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot2.webp?raw=true"/>
+<img width=16px>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot3.webp?raw=true"/><br>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot4.webp?raw=true"/>
+<img width=16px>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot5.webp?raw=true"/><br>
+<img width=400px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/screenshots/screenshot6.webp?raw=true"/><br>
+The <b>Debug Overlay</b> renders some info over the redstone blocks in realtime
+</p> 
