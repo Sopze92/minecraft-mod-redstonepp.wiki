@@ -4,11 +4,14 @@
 The <b>Redstone Pulse</b> repeats the input signal in form of pulses with an interval set by the user
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/pulse/recipe.webp?raw=true"/></p>
+
 ## Usage
 Right-click on the block to cycle the pulse interval upwards, from 1 to 10
 <br>
 If the input is greater than 0, it will output a signal with the same strength for 2 ticks (0.1s) with a time separation set by the interval value
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/pulse/recipe.webp?raw=true"/></p>
+<br><br>
 The interval timespan based on the value choosen is the following:
 
 |Value|Ticks|Seconds|
