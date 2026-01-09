@@ -10,7 +10,7 @@ The <b>Redstone Coil</b> increments the redstone signal strength by an amount se
 ## Usage
 Right-click on the block to cycle the signal increment upwards, from 0 to 15
 <br>
-If the input is greater than 0, the output will be the input + the value stored by the block <i>(limited to 15 as any other redstone signal)</i>
+If the input is greater than 0, the output will be the input plus the value stored by the block <i>(limited to 15 as any other redstone signal)</i>
 
 ## Wiring / Locking
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/wiring.webp?raw=true"/><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/coil/lock.webp?raw=true"/></p>
