@@ -8,7 +8,11 @@ The <b>Redstone Inverter</b> inverts the input signal and outputs it
 <p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/inverter/recipe.webp?raw=true"/></p>
 
 ## Usage
-It will output the opposite redstone signal strength of whatever the input strength is, which can be seen as just `output = 15 - input`, it will also provide a constant signal of 15 if no input is connected
+It will output the opposite redstone signal strength of whatever the input strength is, which can be seen as just
+<br>
+`output = 15 - input`
+<br>
+it will also provide a constant signal of 15 if no input is connected
 <br>
 This block, as the default redstone torch, can burn down for a few seconds if switched repeteadly in a short amount of time
 
