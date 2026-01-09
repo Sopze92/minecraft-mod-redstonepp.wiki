@@ -34,7 +34,7 @@ The available operators and their result are the following:
 |!\|\||Nor|!(A>T\|\|B>T)|Outputs C if none of A and B are above T, 0 otherwise|
 |^|Xor|A>T!=B>T|Outputs C if only one of A and B are above T, 0 otherwise|
 |!^|XNor|A>T==B>T|Outputs C if both of A and B have the same result testing against T, 0 otherwise|
-|im|Imply|!(A>T)||B>T|Outputs C if A is not above T, or B is, 0 otherwise|
+|im|Imply|!(A>T)\|\|B>T|Outputs C if A is not above T, or B is, 0 otherwise|
 |!im|Nimply|A>T&&!(B>T)|Outputs C if A is above T and B is not, 0 otherwise|
 
 ## Wiring
