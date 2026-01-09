@@ -5,7 +5,7 @@ The <b>Manlight Detector</b> provides a signal of a strength based on the light 
 <hr>
 
 ## Crafting
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/manlight_detector/recipe.webp?raw=true"/></p>
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/manlight_detector/recipe.webp?raw=true"/></p>
 
 ## Usage
 Right-click on the block to switch between inverted and normal states
