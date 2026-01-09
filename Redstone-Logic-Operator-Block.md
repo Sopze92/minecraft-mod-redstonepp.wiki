@@ -32,10 +32,10 @@ The available operators and their result are the following:
 |\|\||Or|A>T\|\|B>T|Outputs C if either (or both) A or B are above T, 0 otherwise|
 |!&&|Nand|!(A>T&&B>T)|Outputs C if not both A and B are above T, 0 otherwise|
 |!\|\||Nor|!(A>T\|\|B>T)|Outputs C if none of A and B are above T, 0 otherwise|
-|^|Xor|A>T^B>T|Outputs C if only one of A and B are above T, 0 otherwise|
-|!^|XNor|!(A>T^B>T)|Outputs C if both of A and B have the same result testing against T, 0 otherwise|
-|im|Imply|imp(A>T,B>T)|Outputs C if A is not above T, or B is, 0 otherwise|
-|!im|Nimply|nimp(A>T,B>T)|Outputs C if A is above T and B is not, 0 otherwise|
+|^|Xor|A>T!=B>T|Outputs C if only one of A and B are above T, 0 otherwise|
+|!^|XNor|A>T==B>T|Outputs C if both of A and B have the same result testing against T, 0 otherwise|
+|im|Imply|!(A>T)||B>T|Outputs C if A is not above T, or B is, 0 otherwise|
+|!im|Nimply|A>T&&!(B>T)|Outputs C if A is above T and B is not, 0 otherwise|
 
 ## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/logic_operator/wiring.webp?raw=true"/></p>
