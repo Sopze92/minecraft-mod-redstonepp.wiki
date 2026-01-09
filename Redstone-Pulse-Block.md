@@ -19,10 +19,10 @@ The interval timespan based on the value choosen is the following:
 |4|4|0.2s|
 |5|5|0.25s|
 |6|10|0.5s|
-|6|20|1.0s|
-|6|40|2.0s|
-|6|50|2.5s|
-|7|100|5.0s|
+|7|20|1.0s|
+|8|40|2.0s|
+|9|50|2.5s|
+|10|100|5.0s|
 
 ## Wiring
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/pulse/wiring.webp?raw=true"/></p>
