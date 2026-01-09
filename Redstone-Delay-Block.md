@@ -4,11 +4,14 @@
 The <b>Redstone Delay</b> holds the redstone signal by an amount of time set by the user
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/delay/recipe.webp?raw=true"/></p>
+
 ## Usage
 Right-click on the block to cycle the holding level value upwards, from 1 to 7
 <br>
 It works exactly as the default redstone repeater, but its holding times are way longer
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/delay/recipe.webp?raw=true"/></p>
+<br><br>
 The time it holds the signal based on the lever position is the following:
 
 |Value|Ticks|Seconds|
