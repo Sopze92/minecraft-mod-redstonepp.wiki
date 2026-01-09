@@ -4,9 +4,11 @@
 The <b>Redstone Latch</b> switches its On/Off state every time it gets powered, and retains the input strength
 <hr>
 
+## Crafting
+<p align=center><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/recipe.webp?raw=true"/></p>
+
 ## Usage
 If the input is greater than 0 while this block is Off, it will turn On and start providing a signal of the same strength as the input, to turn it Off again, it requires to cease any input and power it again
-<p align=right><img src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/recipe.webp?raw=true"/></p>
 
 ## Wiring / Locking
 <p align=center><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/wiring.webp?raw=true"/><img width=128px src="https://github.com/Sopze92/minecraft-mod-redstonepp/blob/main/.resources/blocks/latch/lock.webp?raw=true"/></p>
